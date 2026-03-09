@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QR Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>QR Code Generator</h2>
+
+<form id="qrForm">
+  <input type="text" id="qrText" placeholder="Enter text or URL">
+  <select id="qrType">
+    <option value="text">Text</option>
+    <option value="url">URL</option>
+    <option value="email">Email</option>
+    <option value="phone">Phone</option>
+  </select>
+
+  <label>Expiry Date (optional):</label>
+  <input type="date" id="qrExpiry">
+
+  <label>Password (optional):</label>
+  <input type="text" id="qrPassword" placeholder="Password">
+
+  <label>
+    <input type="checkbox" id="qrOneTime"> One-time QR
+  </label>
+
+  <button type="submit">Generate QR</button>
+</form>
+
+<div id="qrResult"></div>
+
+<h3>Your QR Codes</h3>
+
+<div id="qrList"></div>
+
+<button onclick="logout()">Logout</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
